@@ -13,3 +13,33 @@ body {
     color-scheme: dark;
   }
 }
+
+.button{
+  color: orangered;
+  border: 1px;
+  padding: 8px;
+  margin-right: 8px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.parent-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 200px;
+  border: 1px orange solid;
+}
+
+.app-title{
+  font-size: 26px;
+}
+
+.count{
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
